@@ -1,0 +1,97 @@
+.main{
+    width: 100%;
+    height: 95vh;
+    display: flex;
+
+}
+.nav{
+    text-align: center;
+    margin-top: 15px;
+}
+
+nav h3 {
+display: inline-block;
+margin: 12px;
+font-size: 22px;
+padding: 10px;
+border-radius: 15px;
+border: 1px solid transparent;
+transition: all 0.4 linear;
+}
+
+nav h3 a {
+color: rgb(80, 211, 216);
+text-decoration: none;
+  font-family: "Playwrite GB J Guides", cursive;
+
+}
+
+nav h3 :hover{
+    
+    transform: translateY(-8%);
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+}
+
+.leftside{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    width: 70%;
+height: 100vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: start;
+gap: 10px;
+}
+
+.content h1{
+    transform: translateY(-10%);
+    background-color: rgb(216, 33, 94);
+}
+
+.content button{
+    width: 160%;
+    background-color: rgb(82, 94, 148);
+    height: 48px;
+    border:  1px solid plum;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3 linear;
+    font-size: large;
+}
+
+.content p{
+    font-size: 17px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.rightside{
+    width: 50%;
+    height: 90%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rightside img{
+    width: 50%;
+    height: 55%;
+    border-radius: 50%;
+    transition: all 0.3 linear;
+    justify-content: center;
+    align-items: center;
+    background-color: violet;
+}
+
+.rightside img :hover{
+transform: translateY(-10%);
+ box-shadow: rgba(207, 177, 41, 0.219) -5px 5px, rgba(240, 46, 170, 0.3) -10px 10px, rgba(240, 46, 170, 0.2) -15px 15px, rgba(240, 46, 170, 0.1) -20px 20px, rgba(240, 46, 170, 0.05) -25px 25px;
+
+}
